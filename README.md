@@ -6,8 +6,12 @@
 
 <p align="center">
   <strong>Wonsan Harbour for Wargame: AirLand Battle</strong><br>
-  <a href="https://github.com/AirlandModding/Airland-Workshop/releases/tag/v1.0.0">Download v1.0.0 for Windows x64</a> · <a href="https://airlandmodding.com">Airland Modding</a>
+  <a href="https://github.com/AirlandModding/Airland-Workshop/releases/tag/v1.0.1">Download v1.0.1 for Windows x64</a> · <a href="https://airlandmodding.com">Airland Modding</a>
 </p>
+
+> **Before you install** — [Read the Workshop licence and disclaimer](https://github.com/AirlandModding/Airland-Workshop/blob/v1.0.1/LICENSE.txt). Workshop is free for personal, non-commercial use. Please share the official download link. Rehosting requires prior written permission.
+>
+> Wonsan Harbour Build 53 adds one map and replaces seven shared AirLand Battle archives. Back up your game files, saves and profiles independently before installing. Installation and recovery can fail. Playing may affect career statistics. Workshop is supplied as is, subject to your statutory rights. Third-party licences apply separately.
 
 Airland Modding Workshop is a community map installer for **Wargame: AirLand Battle**. Our first release brings **Wonsan Harbour** to Skirmish, with a harbour minimap and seven bridges to fight over.
 
@@ -17,7 +21,7 @@ Workshop builds Wonsan on your PC using files from your own AirLand Battle and R
 |---|---|
 | In the map list | **wonsan0:36** · 0:36 is the catalogue number |
 | Map code | `W53-D9A9A9FD-F50BF524` |
-| Download | Windows x64 · 21.46 MB |
+| Download | Windows x64 · 21.51 MB |
 
 ## Before you start
 
@@ -28,18 +32,19 @@ Workshop builds Wonsan on your PC using files from your own AirLand Battle and R
 
 ## Install Wonsan
 
-1. Open the [v1.0.0 release](https://github.com/AirlandModding/Airland-Workshop/releases/tag/v1.0.0). Under **Assets**, download the Windows x64 ZIP. You can [check the download](#check-the-download) before extracting it.
+1. Open the [v1.0.1 release](https://github.com/AirlandModding/Airland-Workshop/releases/tag/v1.0.1). Under **Assets**, download the Windows x64 ZIP. You can [check the download](#check-the-download) before extracting it.
 2. Extract the entire ZIP to a folder outside both games. Keep **WonsanBuilder** beside **AirlandModdingWorkshop.exe** and open the executable.
 3. Check that both games show **Located**. If either is missing, open **Game folders** and choose **Browse**.
 4. Select **Prepare map**. If Workshop already has a prepared copy, select **Verify map** instead.
-5. Choose **Review files**. Workshop lists one new map and seven AirLand archive replacements. Check the paths, tick the approval box and select **Install map**.
-6. When you see **Map installed**, close Workshop. Start AirLand Battle normally, open **Skirmish** and choose **wonsan0:36**.
+5. Choose **Review files**. Workshop lists one new map and seven AirLand archive replacements. Check the paths and select **Read licence and disclaimer**. A copy of the terms is also in `LICENSE.txt` in the extracted folder.
+6. If you agree, choose **Back to review**. Tick the licence and file-change boxes separately, then select **Install map**. **Decline and cancel** leaves both games unchanged.
+7. When you see **Map installed**, close Workshop. Start AirLand Battle normally, open **Skirmish** and choose **wonsan0:36**.
 
 The **Field guide** in Workshop shows each step.
 
 ## Backups and removal
 
-Workshop saves the seven original archives before replacing them. **Keep the extracted installer, its backups and its installation record** while Wonsan is installed. You can see the recovery locations under **Game folders**.
+Workshop saves the seven original archives before replacing them. These copies do not include your saves or profiles. You can uninstall or recover without accepting the licence. **Keep the extracted installer, its backups and its installation record** while Wonsan is installed. You can see the recovery locations under **Game folders**.
 
 To uninstall, close AirLand Battle and reopen the same Workshop version. Select **Uninstall → Check files**. Review the changes, tick the approval box and choose **Uninstall map**. Workshop removes its map and verifies the seven restored originals. The prepared map and local history stay on your PC.
 
@@ -56,17 +61,17 @@ Uninstall before switching Workshop versions or asking Steam to verify AirLand B
 To verify the ZIP’s SHA-256 checksum, download the matching `.zip.sha256` file from the same release. Keep both files in the same folder with their original names. Open PowerShell in that folder and run the following commands.
 
 ```powershell
-$zip = 'airland-modding-workshop-v1.0.0--airland-workshop.wonsan-b53-win-x64.zip'
+$zip = 'airland-modding-workshop-v1.0.1--airland-workshop.wonsan-b53-win-x64.zip'
 $expected = (Get-Content -LiteralPath "$zip.sha256" -Raw -ErrorAction Stop).Trim().Split(' ')[0]
 $actual = (Get-FileHash -LiteralPath $zip -Algorithm SHA256 -ErrorAction Stop).Hash
-$actual -eq $expected -and $actual -eq 'b0074975d8d767e1ec5c377fe8a4517c715d2a55a1008ddbe6685941b8d009d4'
+$actual -eq $expected -and $actual -eq 'ee00d28ff8ca628ff58975536c0d44fd601aa852f1941c1b02bc35224e774b15'
 ```
 
-**True** means the ZIP matches both the checksum file and the v1.0.0 digest above. If you see **False** or an error, leave the ZIP unopened, check the filenames and download both files again from the release.
+**True** means the ZIP matches both the checksum file and the v1.0.1 digest above. If you see **False** or an error, leave the ZIP unopened, check the filenames and download both files again from the release.
 
 ## Known limitations
 
-- Version 1.0.0 includes one map version. The optional map code helps players compare versions in a lobby. A match does not guarantee synchronised play. Multiplayer between two PCs and replay playback remain unverified.
+- Version 1.0.1 includes one map version. The optional map code helps players compare versions in a lobby. A match does not guarantee synchronised play. Multiplayer between two PCs and replay playback remain unverified.
 - Water, lighting and building outlines can differ from Red Dragon. Single-player matches can affect career statistics.
 - The installer is unsigned. A game update or another mod may change files that Workshop needs to verify.
 

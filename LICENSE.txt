@@ -1,0 +1,80 @@
+AIRLAND MODDING WORKSHOP
+Non-commercial freeware licence and disclaimer
+Version 1.0  |  1 January 2027
+
+1. What this covers
+
+The rights holders in the original Airland Modding Workshop software,
+documentation and artwork (together, "we") grant you the permissions
+below for the Airland material supplied with these terms. We reserve
+all other rights in that material. Workshop is an independent fan project.
+
+2. What you may do
+
+You may download, install and run Workshop free of charge on devices
+you own or control for personal, non-commercial use. You may make
+personal backup copies, keeping the licence and notices with them.
+
+You may share links to the official downloads. You may make and publish
+videos, streams, reviews and tutorials about Workshop, including reasonable
+screenshots and recordings of its interface. Incidental advertising revenue
+on that coverage is allowed. You may identify Workshop by name and show
+its branding as it appears in the software. Do not imply endorsement.
+
+3. What requires permission
+
+You may not sell, rent, sublicense for payment or otherwise commercially
+exploit Workshop under this licence, except for the coverage allowed above.
+
+Obtain our prior written permission to rehost, upload, bundle or distribute
+Workshop or its components, to modify or distribute modified versions of
+our material, or to use our logos or branding for another project.
+For permission requests, use the official project channels at
+https://github.com/AirlandModding/Airland-Workshop
+
+4. Other rights
+
+These terms do not limit rights that applicable law prevents us from
+restricting. They do not override rights granted under GitHub's terms
+for content hosted there, including viewing and forking a public repository.
+
+Third-party components remain subject to their own licences, including
+any broader rights they give you. See Third-party notices.txt and the
+licences supplied with the package. We grant no rights in either game,
+game assets, third-party trademarks or other third-party material.
+Use lawfully obtained compatible games and follow their applicable terms.
+Permission to cover Workshop does not grant permission to publish game
+content. This project is independent of Eugen Systems and the publishers.
+
+5. Risks and backups
+
+Workshop changes game files. An interrupted operation, an update, a
+conflicting mod or an incompatible installation may cause data loss,
+damaged archives or an unplayable game. Play may affect career statistics.
+
+Before proceeding, make independent backups of affected game files,
+saves and profiles. Read Start here.txt, close both games, let updates
+finish and review the proposed changes. Keep the installer, recovery
+records and backups until removal is complete. If files differ unexpectedly,
+stop and preserve them. Recovery tools cannot guarantee full restoration.
+
+6. Warranty and support
+
+To the fullest extent permitted by applicable law, Workshop is supplied
+"as is" without express or implied warranties, including of satisfactory
+quality, fitness for purpose or compatibility. We do not guarantee error-free
+operation, successful recovery or compatibility with updates or other mods.
+We make no commitment to continued hosting, support, maintenance or updates.
+
+7. Liability
+
+To the fullest extent permitted by applicable law, we exclude liability
+for loss or damage arising from installing, using, being unable to use,
+removing or attempting to recover from Workshop, including loss of data,
+damage to files, loss of progress, downtime, recovery costs and indirect
+or consequential losses, whether in contract, negligence or otherwise.
+
+Nothing in these terms excludes or limits liability for death or personal
+injury caused by negligence, fraud, fraudulent misrepresentation or any
+liability that cannot lawfully be excluded or limited. Your mandatory
+statutory rights remain unaffected.
